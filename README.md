@@ -1,8 +1,8 @@
 # Meritop App
 
 
-This app was created automatically by Base44.
-It's a Vite+React app that communicates with the Base44 API.
+Meritop is an on-chain reward automation platform that connects brands with creators and transparently distributes campaign rewards based on performance metrics such as engagement, views, or sign-ups.
+
 
 ## Running the app
 
@@ -16,5 +16,4 @@ npm run dev
 ```bash
 npm run build
 ```
-
-For more information and support, please contact Base44 support at app@base44.com.
+Meritop
